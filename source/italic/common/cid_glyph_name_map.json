@@ -65530,9 +65530,29 @@
         "codepoint": "32064"
     },
     {
+        "cid": 13227,
+        "glyphName": "u2106C",
+        "codepoint": "2106C"
+    },
+    {
+        "cid": 13228,
+        "glyphName": "u21523",
+        "codepoint": "21523"
+    },
+    {
+        "cid": 13229,
+        "glyphName": "u24202",
+        "codepoint": "24202"
+    },
+    {
         "cid": 13230,
         "glyphName": "uni5708",
         "codepoint": "5708"
+    },
+    {
+        "cid": 13231,
+        "glyphName": "u2475B",
+        "codepoint": "2475B"
     },
     {
         "cid": 13232,
@@ -65540,9 +65560,19 @@
         "codepoint": "5709"
     },
     {
+        "cid": 13233,
+        "glyphName": "u25E38",
+        "codepoint": "25E38"
+    },
+    {
         "cid": 13234,
         "glyphName": "uni570A",
         "codepoint": "570A"
+    },
+    {
+        "cid": 13235,
+        "glyphName": "u2784B",
+        "codepoint": "2784B"
     },
     {
         "cid": 13236,
@@ -65553,6 +65583,16 @@
         "cid": 13237,
         "glyphName": "uni570C",
         "codepoint": "570C"
+    },
+    {
+        "cid": 13238,
+        "glyphName": "u2791B",
+        "codepoint": "2791B"
+    },
+    {
+        "cid": 13239,
+        "glyphName": "u27F10",
+        "codepoint": "27F10"
     },
     {
         "cid": 13240,
@@ -65580,6 +65620,16 @@
         "codepoint": "5711"
     },
     {
+        "cid": 13245,
+        "glyphName": "u27FBB",
+        "codepoint": "27FBB"
+    },
+    {
+        "cid": 13246,
+        "glyphName": "u28334",
+        "codepoint": "28334"
+    },
+    {
         "cid": 13247,
         "glyphName": "uni5712",
         "codepoint": "5712"
@@ -65600,9 +65650,19 @@
         "codepoint": "5715"
     },
     {
+        "cid": 13251,
+        "glyphName": "u2844A",
+        "codepoint": "2844A"
+    },
+    {
         "cid": 13252,
         "glyphName": "uni5716",
         "codepoint": "5716"
+    },
+    {
+        "cid": 13253,
+        "glyphName": "u28CAD",
+        "codepoint": "28CAD"
     },
     {
         "cid": 13254,
@@ -65625,9 +65685,19 @@
         "codepoint": "571A"
     },
     {
+        "cid": 13258,
+        "glyphName": "u29326",
+        "codepoint": "29326"
+    },
+    {
         "cid": 13259,
         "glyphName": "uni571B",
         "codepoint": "571B"
+    },
+    {
+        "cid": 13260,
+        "glyphName": "u3155F",
+        "codepoint": "3155F"
     },
     {
         "cid": 13261,
