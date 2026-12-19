@@ -1,8 +1,8 @@
 /**
  * Font family: Chiron Hei HK WS, generated from Chiron Hei HK
- * Version: 2.609
+ * Version: 2.610
  * Website: https://chiron-fonts.github.io/
- * Build time: 2026-05-11 18:41:29
+ * Build time: 2026-12-19 11:49:20
  */
 /* [t0/lgc] (1618) */
 @font-face {
@@ -975,6 +975,15 @@
   font-display: swap;
   src: url('../woff2/vf/t0/ichk.woff2') format('woff2-variations'), url('../woff2/vf/t0/ichk.woff2') format('woff2 supports variations');
   unicode-range: U+5ef1, U+6250, U+6264, U+65d0, U+6a16, U+6be7, U+7502, U+7650, U+7935, U+7a47, U+82b5, U+85b6, U+8f2e, U+9b01, U+9b0e, U+9beb, U+2bb37, U+2d25d;
+}
+/* [t0/gfx_92] (98) */
+@font-face {
+  font-family: 'Chiron Hei HK WS';
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url('../woff2/vf/t0/gfx_92.woff2') format('woff2-variations'), url('../woff2/vf/t0/gfx_92.woff2') format('woff2 supports variations');
+  unicode-range: U+2472-2473, U+2482-2487, U+2492-24b5, U+24c6, U+24cb, U+24cd, U+24cf, U+24e0, U+24eb-24f4, U+24f6-24fe, U+3251-325f, U+32b1-32bf;
 }
 /* [t0/m0] (7) */
 @font-face {

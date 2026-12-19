@@ -1,3 +1,12 @@
+v2.610 (2026/12/19)
+===================
+- 更新《粵典》及《粵音資料集叢》外字支援。
+- 修正 Normal, SemiBold 字重 OS/2 table 中的 weightClass 值。
+- Webfont 加入更多 Enclosed Alphanumerics 字元。
+- 修正 OpenType halt、vhal 特性中的字符位移。
+- 為括號字符補回 OpenType palt、vpal 特性，寬度為 700 FUnits，對齊間距與 halt、vhal 相同。
+- 增加 OpenType chws、vchw 特性。
+ 
 v2.609 (2026/05/13)
 ===================
 - 調整「今」部件字形。
